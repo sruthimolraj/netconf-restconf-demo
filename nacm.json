@@ -1,0 +1,9 @@
+{
+  "ietf-netconf-acm:nacm": {
+    "enable-nacm": true,
+    "read-default": "permit",
+    "write-default": "permit",
+    "exec-default": "permit",
+    "enable-external-groups": true
+  }
+}
